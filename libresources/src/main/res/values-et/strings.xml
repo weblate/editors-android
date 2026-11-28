@@ -77,4 +77,6 @@
     <string name="editors_doc_close">Sulge</string>
     <string name="editors_close">Sulge</string>
     <string name="editors_doc_statistics_paragraphs">Lõigud</string>
+    <string name="editors_file">Fail</string>
+    <string name="editors_done">Valmis</string>
 </resources>
