@@ -147,4 +147,6 @@
     <string name="editors_cells_borders_left">Vasak ääris</string>
     <string name="editors_cells_borders_right">Parem ääris</string>
     <string name="editors_cells_borders_none">Ääriseid pole</string>
+    <string name="editors_doc_toc_update">Uuenda</string>
+    <string name="editors_doc_mobile_view">Mobiilivaade</string>
 </resources>
