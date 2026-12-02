@@ -149,4 +149,12 @@
     <string name="editors_cells_borders_none">Ääriseid pole</string>
     <string name="editors_doc_toc_update">Uuenda</string>
     <string name="editors_doc_mobile_view">Mobiilivaade</string>
+    <string name="editors_doc_footnote">Joonealune märkus</string>
+    <string name="editors_doc_endnote">Lõpumärkus</string>
+    <string name="editors_doc_table_menu">Tabel</string>
+    <string name="editors_table_insert">Tabel</string>
+    <string name="editors_doc_edit_footer">Muuda jalust</string>
+    <string name="editors_doc_edit_header">Muuda päist</string>
+    <string name="editors_fill_stop_position">Asukoht</string>
+    <string name="editors_doc_different_first">Esimene leht on erinev</string>
 </resources>
