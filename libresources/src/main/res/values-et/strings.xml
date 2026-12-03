@@ -157,4 +157,21 @@
     <string name="editors_doc_edit_header">Muuda päist</string>
     <string name="editors_fill_stop_position">Asukoht</string>
     <string name="editors_doc_different_first">Esimene leht on erinev</string>
+    <string name="editors_cells_format_general">Üldine</string>
+    <string name="editors_cells_format_number">Number</string>
+    <string name="editors_cells_format_currency">Valuuta</string>
+    <string name="editors_cells_format_percent">Protsent</string>
+    <string name="editors_cells_format_date">Kuupäev</string>
+    <string name="editors_doc_columns">Veerud</string>
+    <string name="editors_doc_rows">Read</string>
+    <string name="editors_cell_hint">Väärtus või =valem</string>
+    <string name="editors_text_box">Tekstikast</string>
+    <string name="editors_format_fonts_recent">Hiljuti kasutatud</string>
+    <string name="editors_format_fonts_all">Kõik kirjatüübid</string>
+    <string name="editors_format_clear">Tühjenda</string>
+    <string name="editors_sign_clear">Tühjenda</string>
+    <string name="editors_forms_clear">Tühjenda</string>
+    <string name="editors_format_small_caps">Kapiteelkiri</string>
+    <string name="editors_sdk_table_of_contents">Sisukord</string>
+    <string name="editors_doc_accept">Nõustu</string>
 </resources>
