@@ -244,7 +244,7 @@
     <string name="editors_doc_portrait">Stående</string>
     <string name="editors_doc_landscape">Liggende</string>
     <string name="editors_doc_size">Størrelse</string>
-    <string name="editors_color_scheme">Farveskema</string>
+    <string name="editors_color_scheme">Farvepalet</string>
     <string name="editors_slide_size">Slidestørrelse</string>
     <string name="editors_cells_view">Visning</string>
     <string name="editors_cells_gridlines">Gitterlinjer</string>
