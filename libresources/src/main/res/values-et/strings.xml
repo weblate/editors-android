@@ -220,4 +220,17 @@
     <string name="editors_format_line_at_least">Vähemalt</string>
     <string name="editors_chart_auto">Automaatne</string>
     <string name="editors_format_all_caps">Läbivad suurtähed</string>
+    <string name="editors_shape_outline_color">Värv</string>
+    <string name="editors_fill_color">Värv</string>
+    <string name="editors_shape_opacity">Läbipaistmatus</string>
+    <string name="editors_doc_reject">Hülga</string>
+    <string name="editors_search_previous">Eelmine</string>
+    <string name="editors_search_next">Järgmine</string>
+    <string name="editors_sdk_caption">Selgitav tekst</string>
+    <string name="editors_style_caption">Selgitav tekst</string>
+    <string name="editors_format_spacing">Vahed</string>
+    <string name="editors_slide">Slaid</string>
+    <string name="editors_pdf_edit_text">Muuda teksti</string>
+    <string name="editors_pdf_edit_text_done">Teksti muutmiseks klõpsa seda</string>
+    <string name="editors_saved">Salvestatud</string>
 </resources>
