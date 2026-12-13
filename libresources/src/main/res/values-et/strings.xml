@@ -233,4 +233,9 @@
     <string name="editors_pdf_edit_text">Muuda teksti</string>
     <string name="editors_pdf_edit_text_done">Teksti muutmiseks klõpsa seda</string>
     <string name="editors_saved">Salvestatud</string>
+    <string name="editors_search_replace_all">Kõik</string>
+    <string name="editors_shape_border_type">Äärise tüüp</string>
+    <string name="editors_doc_merge_cells">Ühenda lahtrid</string>
+    <string name="editors_chart_axis_vertical_settings">Püstloodis telg</string>
+    <string name="editors_chart_axis_horizontal_settings">Rõhtloodis telg</string>
 </resources>
